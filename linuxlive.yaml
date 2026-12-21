@@ -86,7 +86,7 @@ persistence: true
 packages:
   - rtl-sdr
   - rtl-433
-  - dump1090-mutability
+  - readsb
   - multimon-ng
   - direwolf
   - ax25-tools
@@ -102,6 +102,9 @@ packages:
   - ssss
   - qrencode
 files:
+  - src: files/readsb-manual.conf
+    dest: "/etc/systemd/system/readsb.service.d/manual.conf"
+    mode: "0644"
   - src: files/motd
     dest: "/etc/motd"
     mode: "0644"
