@@ -1,10 +1,10 @@
-# Number Stations, made with the linuxlive.com wizard on 2026-10-24.
+# Number Stations, made with the linuxlive.com wizard on 2026-12-21.
 # Build it in your own GitHub from https://github.com/Eric-Ness/linuxlive-distro (see README.md)
 schema_version: 1
 name: "Number Stations"
-version: "0.3"
-base: ubuntu
-desktop: gnome
+version: "0.5"
+base: debian
+desktop: cinnamon
 apps:
   - firefox
   - audacity
@@ -29,7 +29,16 @@ flathub:
 branding:
   wallpaper: assets/wallpaper.png
   logo: assets/logo.png
-  accent_color: "#3b7ea1"
+  accent_color: "#c96226"
+  look: linuxlive
+  style:
+    start: console
+    colors:
+      paper: "#f6f9fb"
+      ink: "#172a36"
+      main: "#25546f"
+      bar: "#f6f9fb"
+    font: inter
   splash:
     script: assets/splash/splash.script
     images:
